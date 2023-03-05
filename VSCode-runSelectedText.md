@@ -1,5 +1,11 @@
 ##
 
+* https://code.visualstudio.com/docs/terminal/basics#_run-selected-text
+
+
+
+##
+
 * https://github.com/ipavlovski/dotfiles/blob/a96f135ebecf793d515bd4ee82e9f4f6fbc7ae83/Code/User/settings.json#L297
 * https://github.com/heavywatal/dotfiles/blob/c744aca463e4f42663c16d99c9eaeb6da7dfa19d/.config/Code/User/keybindings.json#L94
 
