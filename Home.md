@@ -1,2 +1,1 @@
-Contributions are welcome.
-
+(contributions are welcome, of course)
