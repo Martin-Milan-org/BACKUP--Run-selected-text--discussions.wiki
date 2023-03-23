@@ -1,1 +1,1 @@
-* https://github.com/microsoft/vscode/wiki/Terminal-Issues
+[* https://github.com/microsoft/vscode/wiki/Terminal-Issues](https://github.com/microsoft/vscode/wiki/Terminal-Issues#diagnosing-terminal-issues)
