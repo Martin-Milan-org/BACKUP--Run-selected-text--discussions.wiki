@@ -19,7 +19,9 @@
 
 * https://github.com/ivoh/vscode-sendToTerminalPlus
 
+### source code
 
+* https://github.com/microsoft/vscode/blob/88089a8edb21a6c0e1ee5e5b9a542383ad7269f6/src/vs/workbench/contrib/terminal/browser/terminalActions.ts#L577
 
 ### history
 
