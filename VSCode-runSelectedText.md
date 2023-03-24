@@ -1,9 +1,6 @@
-# Visual Studio Code
-
-* https://github.com/microsoft/vscode
 
 
-## runSelectedText
+
 
 * https://code.visualstudio.com/docs/terminal/basics#_run-selected-text
 
